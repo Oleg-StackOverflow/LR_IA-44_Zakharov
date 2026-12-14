@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ЛР №6. Варіант 10 — Колекція блоків</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="page-header">
+        <a href="../index.html" class="back-link">&larr; До всіх завдань</a>
+        <p class="page-header__lab">Лабораторна робота №6 · Варіант 10</p>
+        <h1>Створення та очищення колекції елементів</h1>
+    </header>
+
+    <main class="container">
+        <section class="task task--v10">
+            <p class="task__text">Введіть число від 1 до 100 і натисніть Create — з'явиться стільки квадратів, кожен на 10 px більший за попередній. Destroy очищає колекцію.</p>
+
+            <div id="controls">
+                <input type="number" min="1" max="100" step="1" />
+                <button type="button" data-create>Create</button>
+                <button type="button" data-destroy>Destroy</button>
+            </div>
+
+            <div id="boxes"></div>
+        </section>
+    </main>
+
+    <script src="js/variant-10.js"></script>
+</body>
+</html>

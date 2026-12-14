@@ -296,3 +296,17 @@ button {
     font-size: 14px;
     color: #555;
 }
+
+/* ===== ЛР №6 ===== */
+.task__open {
+    padding: 6px 14px;
+    border-radius: 4px;
+    background-color: #3b82f6;
+    color: #fff;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.task__open:hover {
+    background-color: #2563eb;
+}
